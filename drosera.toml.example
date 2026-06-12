@@ -1,0 +1,14 @@
+ethereum_rpc = "https://ethereum-rpc.publicnode.com"
+drosera_rpc = "https://relay.ethereum.drosera.io"
+eth_chain_id = 1
+
+[traps.zk_circuit_integrity_sentinel]
+path = "out/ZKSentinel.sol/ZKCircuitIntegritySentinel.json"
+response_contract = "0xREPLACE_RESPONSE"
+response_function = "handleIncident((bytes32,bytes32,address,address,bytes32,bytes32,bytes32,uint256,uint256))"
+block_sample_size = 3
+cooldown_period_blocks = 5
+min_number_of_operators = 3
+max_number_of_operators = 7
+private_trap = false
+whitelist = []
